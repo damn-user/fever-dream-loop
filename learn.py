@@ -51,7 +51,7 @@ class Generator(nn.Module):
         return self.G(x)
 
 
-class Discriptor(nn.Module):
+class Discriminator(nn.Module):
     def __init__(self):
         super().__init__()
 
@@ -117,7 +117,7 @@ class Encoder(nn.Module):
 
 
 Gen = Generator().to(device)
-Dis = Discriptor().to(device)
+Dis = Discriminator().to(device)
 Enc = Encoder().to(device)
 
 gen_opt = optim.Adam(Gen.parameters(), lr=0.0002, betas=(0.5, 0.999))
