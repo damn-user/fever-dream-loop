@@ -8,17 +8,9 @@
   <img src="test_gif/fever_dream_vid2.gif" alt="Fever Dream Loop Demo 3" width="260" />
 </p>
 
-<div align="center">
-<table>
-  <tr>
-    <td width="420">
 
-[https://github.com](https://github.com/user-attachments/assets/110b228b-0792-489e-9f5b-304dbdb78a9c)
+https://github.com/user-attachments/assets/110b228b-0792-489e-9f5b-304dbdb78a9c
 
-    </td>
-  </tr>
-</table>
-</div>
 
 ## 💡 Concept & How It Works
 
